@@ -15,7 +15,7 @@ This repository contains code and resources for **iOS-table**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kakashi-hatake070/iOS-table.git
+   git clone https://github.com/kakashi-hatake070/ios-table-demo.git
    ```
 2. Open the folder and follow project-specific files/instructions.
 
